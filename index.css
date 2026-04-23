@@ -1,0 +1,22 @@
+body{
+    text-align: center;
+    background-color: beige;
+}
+
+h1{
+    color: rgb(94, 15, 15);
+}
+
+header{
+    border-bottom: solid 2px rgb(129, 105, 105);
+    margin-bottom: 10px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+ul{
+    list-style: none;
+}
